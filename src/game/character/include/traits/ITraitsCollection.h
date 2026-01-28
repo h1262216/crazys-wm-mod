@@ -22,6 +22,7 @@
 
 #include <vector>
 #include <unordered_set>
+#include <cstdint>
 #include "utils/lookup.h"
 #include "Constants.h"
 #include "hDynamicTraitHandle.h"

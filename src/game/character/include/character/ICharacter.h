@@ -28,6 +28,7 @@
 #include <vector>
 #include <variant>
 #include <unordered_map>
+#include <cstdint>
 
 #include "traits/fwd.h"
 
