@@ -24,6 +24,7 @@
 
 #include <memory>
 #include <libavutil/pixfmt.h>
+#include <cstdint>
 
 extern "C" {
     struct AVPacket;

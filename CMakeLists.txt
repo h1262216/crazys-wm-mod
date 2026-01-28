@@ -5,6 +5,9 @@ set(PROJECT_VERSION_TYPE alpha)
 # this needs to happen before the find_package calls, because they register the dlls
 # for install under windows
 if(UNIX)
+    # GCC does not like some of a coercion to const
+    # src/engine/interface/cImageCache.cpp
+    add_compile_options(-fpermissive)
 else()
     # on windows, don't put the dlls/exes into their own directory
     set(CMAKE_INSTALL_BINDIR .)

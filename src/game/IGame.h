@@ -25,6 +25,7 @@
 #include <string>
 #include <functional>
 #include <unordered_set>
+#include <cstdint>
 #include "Constants.h"
 #include <vector>
 #include "scripting.h"

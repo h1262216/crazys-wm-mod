@@ -357,9 +357,9 @@ bool cScreenSlaveMarket::buy_slaves()
             ss << m_TextRepo->get_text("brothel-many", cSlaveMarketIF{});
         }
         ss << "\n";
-    }
 #pragma endregion
 #pragma region //    Send them to Your House        //
+    }
     else if  (m_TargetBuilding->type() == BuildingType::HOUSE)
     {
         if (g_Game->player().disposition() >= 80)                //Benevolent
@@ -390,9 +390,9 @@ bool cScreenSlaveMarket::buy_slaves()
         {
             ss << "";
         }
-    }
 #pragma endregion
 #pragma region //    Send them to the Clinic        //
+    }
     else if  (m_TargetBuilding->type() == BuildingType::CLINIC)
     {
         ss << (numgirls == 1 ? "She is" : "They are") << " brought to the Clinic where they are given a full checkup.\n";
@@ -420,9 +420,9 @@ bool cScreenSlaveMarket::buy_slaves()
                 ss << ".\n";
             }
         }
-    }
 #pragma endregion
 #pragma region //    Send them to the Studio        //
+    }
     else if  (m_TargetBuilding->type() == BuildingType::STUDIO)
     {
         ss << "\"Ok " << (numgirls == 1 ? "my dear" : "ladies") << ", here are a couple of scripts to practice with on your way to the Studio.\"\n";
@@ -471,9 +471,9 @@ bool cScreenSlaveMarket::buy_slaves()
             }
             ss << "The girls practice their scripts, playing different roles and with eachother.\n";
         }
-    }
 #pragma endregion
 #pragma region //    Send them to the Arena            //
+    }
     else if (m_TargetBuilding->type() == BuildingType::ARENA)
     {
         ss << "Guard: \"Ok " << (numgirls == 1 ? "sweetheart" : "ladies") << ", we are headed for the Arena where you will train and eventually fight for your new master, " << g_Game->player().FullName() << ". Your first lesson, to carry these heavy packages to the Arena. Load up and march.\"\n";
@@ -483,9 +483,9 @@ bool cScreenSlaveMarket::buy_slaves()
             girl->constitution(g_Dice % 3);
             girl->tiredness(g_Dice % 30);
         }
-    }
 #pragma endregion
 #pragma region //    Send them to the Centre        //
+    }
     else if (m_TargetBuilding->type() == BuildingType::CENTRE)
     {
         ss << "When " << (numgirls == 1 ? "she arrives" : "the girls arrive") << " at the Centre " << (numgirls == 1 ? "she is" : "they are") << " shown around and then assigned to " << (numgirls == 1 ? "clean the dishes.\n" : "various tasks around the Centre.\n");
@@ -495,9 +495,9 @@ bool cScreenSlaveMarket::buy_slaves()
             girl->morality(g_Dice % 5);
             girl->cooking(g_Dice % 3);
         }
-    }
 #pragma endregion
 #pragma region //    Send them to the Farm            //
+    }
     else if (m_TargetBuilding->type() == BuildingType::FARM)
     {
         ss << (numgirls == 1 ? "She is" : "The girls are") << " brought to your stall at the town's farmers market until they are ready to go to the Farm. While there, " << (numgirls == 1 ? "she is" : "they are") << " shown the various animals and goods that they will be producing on the farm.\n";

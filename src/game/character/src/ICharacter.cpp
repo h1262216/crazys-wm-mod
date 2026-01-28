@@ -31,6 +31,7 @@
 #include "traits/ITraitsCollection.h"
 #include "Inventory.h"
 #include "utils/string.hpp"
+#include <cstdint>
 
 extern cRng g_Dice;
 

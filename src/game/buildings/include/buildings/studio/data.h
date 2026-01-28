@@ -25,6 +25,7 @@
 #include <string>
 #include <vector>
 #include "interface/TableCells.h"
+#include <cstdint>
 
 namespace tinyxml2 {
     class XMLElement;

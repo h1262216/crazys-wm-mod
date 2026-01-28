@@ -24,6 +24,7 @@
 #include <SDL_video.h>
 #include "interface/cInterfaceObject.h"
 #include "interface/cSurface.h"
+#include <cstdint>
 
 class SDL_Surface;
 
